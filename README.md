@@ -1,4 +1,4 @@
-# Reproducible code for the revised HESS TCEV study
+# TCEV study
 
 This repository contains the code used for the revised manuscript, *A New
 Proposal for Optimizing Maximum Hydrological Events Fitting with Flexible TCEV
