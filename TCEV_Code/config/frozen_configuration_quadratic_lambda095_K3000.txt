@@ -1,0 +1,8 @@
+SR-MWS-H configuration selected solely from independent training populations
+weighting=quadratic
+lambda=0.95
+training metric=equal-cell mean Q10/Q20/Q50/Q100 RRMSE
+score=0.13322924
+maximum cell failure rate=0.5000%
+pooled failure rate=0.0833%
+budget=3000; repetitions=200
